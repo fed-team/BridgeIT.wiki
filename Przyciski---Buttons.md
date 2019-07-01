@@ -1,10 +1,10 @@
 Zgodnie z projektem posiadamy 6 rodzajów przycisków.
-*(Primary) Primary Button - przycisk główny
-*(Secondary) Secondary Button - przycisk poboczny
-*(PrimaryOut) Primary Outline Button - przycisk główny z obramowaniem
-*(SecondaryOut) Secondary Outline Button - przycisk poboczny z obramowaniem
-*(PrimarySmall) Primary Small Button - mały przycisk główny
-*(SecondarySmall) Secondary Small Button - mały przycisk poboczny
+* (Primary) Primary Button - przycisk główny
+* (Secondary) Secondary Button - przycisk poboczny
+* (PrimaryOut) Primary Outline Button - przycisk główny z obramowaniem
+* (SecondaryOut) Secondary Outline Button - przycisk poboczny z obramowaniem
+* (PrimarySmall) Primary Small Button - mały przycisk główny
+* (SecondarySmall) Secondary Small Button - mały przycisk poboczny
 
 Wszystkie przyciski posiadają swoje ustandaryzowane style i nie wymagają żadnej ingerencji ze strony programistów dlatego zalecane jest nie edytowanie pliku button.scss (src/assets/style/button.scss).
 
