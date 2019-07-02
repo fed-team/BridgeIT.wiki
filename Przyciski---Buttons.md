@@ -9,11 +9,11 @@ Zgodnie z projektem posiadamy 6 rodzajów przycisków.
 ***
 
 Użycie danego przycisku następuje po wysłanie odpowiedniego propsa w deklaracji komponentu. Aby zadeklarować użycie przycisku należy w odpowiednim miejscu napisać
-`<Button btnValue="Tekst w buttonie" btnClass="btn--właściwość" />`
+`<Button value="Tekst w buttonie" vclass="btn--właściwość" />`
 Gdzie:
 * Button - jest to nazwa stała dla każdego rodzaju przycisku. Tak zadeklarowany komponent automatycznie doda się z klasą "btn" przypisaną na sztywno do przycisku.
-* btnValue - jest to właściwość której nazwa jest stała i trwale przypisana do komponentu przycisku (nie zmieniamy jej). W tej właściwości wpisujemy wartość którą Button ma pokazać w środku jako tekst ("Tekst w buttonie").
-* btnClass - jest to właściwość której nazwa jest stała i trwale przypisana do komponentu przycisku (nie zmieniamy jej). W tej właściwości wpisujemy klasę styli do odpowiadającego w projekcie designu przycisku. Klasy te to:
+* value - jest to właściwość której nazwa jest stała i trwale przypisana do komponentu przycisku (nie zmieniamy jej). W tej właściwości wpisujemy wartość którą Button ma pokazać w środku jako tekst ("Tekst w buttonie").
+* vclass - jest to właściwość której nazwa jest stała i trwale przypisana do komponentu przycisku (nie zmieniamy jej). W tej właściwości wpisujemy klasę styli do odpowiadającego w projekcie designu przycisku. Klasy te to:
 `btn--primary
  btn--secondary
  btn--primaryOut
