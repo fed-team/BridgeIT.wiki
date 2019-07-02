@@ -1,21 +1,27 @@
 Zgodnie z projektem posiadamy 6 rodzajów przycisków.
-* (Primary) Primary Button - przycisk główny
-* (Secondary) Secondary Button - przycisk poboczny
-* (PrimaryOut) Primary Outline Button - przycisk główny z obramowaniem
-* (SecondaryOut) Secondary Outline Button - przycisk poboczny z obramowaniem
-* (PrimarySmall) Primary Small Button - mały przycisk główny
-* (SecondarySmall) Secondary Small Button - mały przycisk poboczny
+* Primary Button - przycisk główny
+* Secondary Button - przycisk poboczny
+* Primary Outline Button - przycisk główny z obramowaniem
+* Secondary Outline Button - przycisk poboczny z obramowaniem
+* Primary Small Button - mały przycisk główny
+* Secondary Small Button - mały przycisk poboczny
+
 ***
 
+Użycie danego przycisku następuje po wysłanie odpowiedniego propsa w deklaracji komponentu. Aby zadeklarować użycie przycisku należy w odpowiednim miejscu napisać
+`<Button btnValue="Tekst w buttonie" btnClass="btn--właściwość" />`
+Gdzie:
+* Button - jest to nazwa stała dla każdego rodzaju przycisku. Tak zadeklarowany komponent automatycznie doda się z klasą "btn" przypisaną na sztywno do przycisku.
+* btnValue - jest to właściwość której nazwa jest stała i trwale przypisana do komponentu przycisku (nie zmieniamy jej). W tej właściwości wpisujemy wartość którą Button ma pokazać w środku jako tekst ("Tekst w buttonie").
+* btnClass - jest to właściwość której nazwa jest stała i trwale przypisana do komponentu przycisku (nie zmieniamy jej). W tej właściwości wpisujemy klasę styli do odpowiadającego w projekcie designu przycisku. Klasy te to:
+`btn--primary
+ btn--secondary
+ btn--primaryOut
+ btn--secondaryOut
+ btn--primarySmall
+ btn--secondarySmall
+`
 
 Wszystkie przyciski posiadają swoje ustandaryzowane style i nie wymagają żadnej ingerencji ze strony programistów dlatego zalecane jest nie edytowanie pliku button.scss (src/assets/style/button.scss).
-
-Dostępna edycja jest jedynie na poziomie wypełnienia przycisku tekstem. Należy zrobić to poprzez wysłanie propsa w trakcie deklaracji komponentu przycisku w komponencie w którym chcemy go umieścić np:
-
-<Primary btnValue="tekst w buttonie" /> Gdzie:
-
-* Primary - jest to zarezerwowana dla danego typu przycisku nazwa (pełna lista wyżej)
-* btnValue - jest to nazwa propsa wysyłanego do komponentu przycisku i jest to nazwa stała używana w każdym typie przycisku
-* "tekst w buttonie" - tutaj wpisujemy frazę na którą jest zapotrzebowanie w zadaniu np. "Zarejestruj się"
 
 Komponenty przycisków zostały tak zaprojektowane aby nie wymagały żadnej ingerencji ze strony programisty, tyczy się to również właściwości "import". Przyciski są przypisane do komponentów globalnych dlatego jedyna deklaracja wymagana do użycia przycisku jest przedstawiona powyżej.
