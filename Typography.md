@@ -1,4 +1,4 @@
-Czcionki i ich wielkości zostały ustandaryzowane i główną jednostką z którą będziemy pracować przy czcionkach i tekstach jest rem.
+Czcionki i ich wielkości zostały ustandaryzowane i główną jednostką z którą będziemy pracować tylko przy czcionkach i tekstach jest rem.
 
 Wielkość czcionki na stałe przypisana do projektu wynosi 10px (62.5%) aby ułatwić pracę innym programistom używająć jednostki REM.
 
