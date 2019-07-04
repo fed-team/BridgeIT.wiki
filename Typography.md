@@ -14,4 +14,4 @@ W projekcie posiadamy dwie główne czcionki
 * Poppins
 * Roboto
 
-Do całego projektu globalnie przypisana jest czcionka Poppins, dlatego jeżeli w projekcie będzie ona wykorzystana, w kodzie nie trzeba jej dodatkowo implementować. Dopiero gdy projekt wymaga użycia czcionki Roboto, dopiero wtedy do danego elementu dodajemy `font-family: "Roboto", sans-serif;`
+Do całego projektu globalnie przypisana jest czcionka Poppins, dlatego jeżeli w projekcie będzie ona wykorzystana, w kodzie nie trzeba jej dodatkowo implementować. Dopiero gdy projekt wymaga użycia czcionki Roboto, wtedy do danego elementu dodajemy `font-family: "Roboto", sans-serif;`
